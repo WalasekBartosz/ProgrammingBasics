@@ -14,5 +14,3 @@ while (number > 0)
     Console.Write(digit);
     number /= 10;
 }
-
-Console.WriteLine();
