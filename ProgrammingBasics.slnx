@@ -18,4 +18,7 @@
     <Project Path="excercise_3/Calculator/Calculator.csproj" />
     <Project Path="excercise_3/NumberSequence/NumberSequence.csproj" />
   </Folder>
+    <Folder Name="/excercise_4/">
+    <Project Path="excercise_4/ArrayAnalyzer/ArrayAnalyzer.csproj" />
+  </Folder>
 </Solution>
