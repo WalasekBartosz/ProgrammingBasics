@@ -21,5 +21,6 @@
     <Folder Name="/excercise_4/">
     <Project Path="excercise_4/ArrayAnalyzer/ArrayAnalyzer.csproj" />
     <Project Path="excercise_4/MovingElements/MovingElements.csproj" />
+    <Project Path="excercise_4/SortArray/SortArray.csproj" />
   </Folder>
 </Solution>
