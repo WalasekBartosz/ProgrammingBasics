@@ -22,5 +22,6 @@
     <Project Path="excercise_4/ArrayAnalyzer/ArrayAnalyzer.csproj" />
     <Project Path="excercise_4/MovingElements/MovingElements.csproj" />
     <Project Path="excercise_4/SortArray/SortArray.csproj" />
+    <Project Path="excercise_4/DuplicatedElements/DuplicatedElements.csproj" />
   </Folder>
 </Solution>
