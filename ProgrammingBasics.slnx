@@ -18,11 +18,14 @@
     <Project Path="excercise_3/Calculator/Calculator.csproj" />
     <Project Path="excercise_3/NumberSequence/NumberSequence.csproj" />
   </Folder>
-    <Folder Name="/excercise_4/">
+  <Folder Name="/excercise_4/">
     <Project Path="excercise_4/ArrayAnalyzer/ArrayAnalyzer.csproj" />
     <Project Path="excercise_4/MovingElements/MovingElements.csproj" />
     <Project Path="excercise_4/SortArray/SortArray.csproj" />
     <Project Path="excercise_4/DuplicatedElements/DuplicatedElements.csproj" />
     <Project Path="excercise_4/MatrixAnalyzer/MatrixAnalyzer.csproj" />
+  </Folder>
+  <Folder Name="/excercise_5/">
+    <Project Path="excercise_5/TextAnalyzer/TextAnalyzer.csproj" />
   </Folder>
 </Solution>
