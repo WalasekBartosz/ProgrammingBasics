@@ -29,5 +29,6 @@
     <Project Path="excercise_5/TextAnalyzer/TextAnalyzer.csproj" />
     <Project Path="excercise_5/Palindrome/Palindrome.csproj" />
     <Project Path="excercise_5/WordAnalyzer/WordAnalyzer.csproj" />
+    <Project Path="excercise_5/MatrixOperations/MatrixOperations.csproj" />
   </Folder>
 </Solution>
